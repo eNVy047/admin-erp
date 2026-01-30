@@ -1,0 +1,22 @@
+{
+  "title": "Explorer",
+  "description": "Explorer student group management",
+  "metrics": [
+    {
+      "title": "Total Students",
+      "value": "380",
+      "change": "+20"
+    },
+    {
+      "title": "Active",
+      "value": "360",
+      "change": "+15"
+    },
+    {
+      "title": "Graduated",
+      "value": "20",
+      "change": "+5"
+    }
+  ]
+}
+

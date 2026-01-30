@@ -1,0 +1,22 @@
+{
+  "title": "Quantum",
+  "description": "Quantum student group management",
+  "metrics": [
+    {
+      "title": "Total Students",
+      "value": "460",
+      "change": "+30"
+    },
+    {
+      "title": "Active",
+      "value": "440",
+      "change": "+25"
+    },
+    {
+      "title": "Graduated",
+      "value": "20",
+      "change": "+5"
+    }
+  ]
+}
+

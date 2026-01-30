@@ -1,0 +1,68 @@
+{
+  "title": "Teachers",
+  "description": "Teacher management system",
+  "metrics": [
+    {
+      "title": "Total Teachers",
+      "value": "224",
+      "change": "+8%",
+      "icon": "users"
+    },
+    {
+      "title": "Active Classes",
+      "value": "45",
+      "change": "+5%",
+      "icon": "book-open"
+    },
+    {
+      "title": "Subjects Taught",
+      "value": "12",
+      "change": "+2%",
+      "icon": "graduation-cap"
+    }
+  ],
+  "items": [
+    {
+      "title": "Introduction",
+      "description": "Teacher introduction and profiles"
+    },
+    {
+      "title": "Get Started",
+      "description": "Getting started guide for teachers"
+    },
+    {
+      "title": "Tutorials",
+      "description": "Teacher tutorials and resources"
+    },
+    {
+      "title": "Changelog",
+      "description": "Teacher system changelog"
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Anna Stewart",
+      "subject": "Mathematics",
+      "classes": 3,
+      "students": 120
+    },
+    {
+      "name": "Volter Anderson",
+      "subject": "Chemistry",
+      "classes": 2,
+      "students": 80
+    },
+    {
+      "name": "Alice Miller",
+      "subject": "English",
+      "classes": 4,
+      "students": 150
+    },
+    {
+      "name": "Monica Peterson",
+      "subject": "Physics",
+      "classes": 2,
+      "students": 90
+    }
+  ]
+}

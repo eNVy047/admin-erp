@@ -1,0 +1,44 @@
+{
+  "title": "Routines",
+  "description": "Routine management system",
+  "metrics": [
+    {
+      "title": "Active Routines",
+      "value": "15",
+      "change": "+3",
+      "icon": "calendar"
+    },
+    {
+      "title": "Classes Covered",
+      "value": "48",
+      "change": "+5",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "Teachers Assigned",
+      "value": "45",
+      "change": "+2",
+      "icon": "users"
+    }
+  ],
+  "items": [
+    {
+      "title": "Routine 1",
+      "description": "First routine schedule",
+      "class": "Class 1-5",
+      "periods": 8
+    },
+    {
+      "title": "Routine 2",
+      "description": "Second routine schedule",
+      "class": "Class 6-8",
+      "periods": 8
+    },
+    {
+      "title": "Routine 3",
+      "description": "Third routine schedule",
+      "class": "Class 9-10",
+      "periods": 8
+    }
+  ]
+}

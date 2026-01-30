@@ -1,0 +1,46 @@
+{
+  "title": "Accounts",
+  "description": "Account management system",
+  "metrics": [
+    {
+      "title": "Total Accounts",
+      "value": "2,324",
+      "change": "+45",
+      "icon": "users"
+    },
+    {
+      "title": "Active Users",
+      "value": "1,890",
+      "change": "+32",
+      "icon": "user-check"
+    },
+    {
+      "title": "Pending",
+      "value": "89",
+      "change": "-12",
+      "icon": "clock"
+    }
+  ],
+  "items": [
+    {
+      "title": "Super Admin",
+      "description": "Super administrator accounts",
+      "count": 5
+    },
+    {
+      "title": "Admin",
+      "description": "Administrator accounts",
+      "count": 12
+    },
+    {
+      "title": "Teacher",
+      "description": "Teacher accounts",
+      "count": 224
+    },
+    {
+      "title": "Student",
+      "description": "Student accounts",
+      "count": 2083
+    }
+  ]
+}

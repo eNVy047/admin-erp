@@ -1,0 +1,40 @@
+{
+  "title": "Settings",
+  "description": "System settings",
+  "categories": [
+    {
+      "title": "General Settings",
+      "description": "Basic system configuration",
+      "icon": "settings"
+    },
+    {
+      "title": "Security Settings",
+      "description": "Password and security options",
+      "icon": "shield"
+    },
+    {
+      "title": "Notification Settings",
+      "description": "Manage notifications and alerts",
+      "icon": "bell"
+    },
+    {
+      "title": "Appearance",
+      "description": "Theme and display preferences",
+      "icon": "palette"
+    }
+  ],
+  "items": [
+    {
+      "title": "Settings 1",
+      "description": "General settings"
+    },
+    {
+      "title": "Settings 2",
+      "description": "Advanced settings"
+    },
+    {
+      "title": "Settings 3",
+      "description": "Security settings"
+    }
+  ]
+}

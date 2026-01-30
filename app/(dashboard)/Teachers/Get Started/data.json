@@ -1,0 +1,22 @@
+{
+  "title": "Get Started",
+  "description": "Getting started guide for teachers",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Create Account",
+      "description": "Set up your teacher account"
+    },
+    {
+      "step": 2,
+      "title": "Complete Profile",
+      "description": "Add your qualifications and expertise"
+    },
+    {
+      "step": 3,
+      "title": "Start Teaching",
+      "description": "Begin managing your classes"
+    }
+  ]
+}
+

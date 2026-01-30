@@ -1,0 +1,50 @@
+{
+  "title": "Subjects",
+  "description": "Subject management system",
+  "metrics": [
+    {
+      "title": "Total Subjects",
+      "value": "12",
+      "change": "+2",
+      "icon": "book"
+    },
+    {
+      "title": "Active Classes",
+      "value": "48",
+      "change": "+5",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "Teachers",
+      "value": "45",
+      "change": "+3",
+      "icon": "users"
+    }
+  ],
+  "items": [
+    {
+      "title": "Mathematics",
+      "description": "Mathematics subject",
+      "classes": 8,
+      "students": 320
+    },
+    {
+      "title": "Science",
+      "description": "Science subject",
+      "classes": 6,
+      "students": 240
+    },
+    {
+      "title": "Social Studies",
+      "description": "Social Studies subject",
+      "classes": 4,
+      "students": 160
+    },
+    {
+      "title": "English",
+      "description": "English subject",
+      "classes": 10,
+      "students": 400
+    }
+  ]
+}

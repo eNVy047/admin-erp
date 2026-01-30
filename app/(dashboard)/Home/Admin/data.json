@@ -1,0 +1,22 @@
+{
+  "title": "Admin",
+  "description": "Admin management dashboard",
+  "metrics": [
+    {
+      "title": "Total Admins",
+      "value": "12",
+      "change": "+2"
+    },
+    {
+      "title": "Active Sessions",
+      "value": "8",
+      "change": "+1"
+    },
+    {
+      "title": "Permissions",
+      "value": "45",
+      "change": "+5"
+    }
+  ]
+}
+

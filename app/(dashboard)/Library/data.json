@@ -1,0 +1,66 @@
+{
+  "title": "Library",
+  "description": "Library management system",
+  "metrics": [
+    {
+      "title": "Total Books",
+      "value": "12,450",
+      "change": "+150",
+      "icon": "book"
+    },
+    {
+      "title": "Borrowed",
+      "value": "3,240",
+      "change": "+45",
+      "icon": "book-open"
+    },
+    {
+      "title": "Available",
+      "value": "9,210",
+      "change": "+105",
+      "icon": "library"
+    }
+  ],
+  "items": [
+    {
+      "title": "Books",
+      "description": "Manage library books",
+      "count": 8500
+    },
+    {
+      "title": "Journals",
+      "description": "Manage journals collection",
+      "count": 1200
+    },
+    {
+      "title": "Magazines",
+      "description": "Manage magazines collection",
+      "count": 1500
+    },
+    {
+      "title": "Newspapers",
+      "description": "Manage newspapers collection",
+      "count": 1250
+    }
+  ],
+  "recentBooks": [
+    {
+      "title": "Introduction to Mathematics",
+      "author": "John Smith",
+      "category": "Mathematics",
+      "available": true
+    },
+    {
+      "title": "Physics Fundamentals",
+      "author": "Jane Doe",
+      "category": "Science",
+      "available": true
+    },
+    {
+      "title": "World History",
+      "author": "Robert Johnson",
+      "category": "History",
+      "available": false
+    }
+  ]
+}

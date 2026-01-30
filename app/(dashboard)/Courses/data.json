@@ -1,0 +1,86 @@
+{
+  "title": "Courses",
+  "description": "Course management system",
+  "metrics": [
+    {
+      "title": "Total Courses",
+      "value": "10",
+      "change": "+2",
+      "icon": "graduation-cap"
+    },
+    {
+      "title": "Total Students",
+      "value": "1,260",
+      "change": "+45",
+      "icon": "users"
+    },
+    {
+      "title": "Average Size",
+      "value": "126",
+      "change": "+5",
+      "icon": "user-check"
+    }
+  ],
+  "items": [
+    {
+      "title": "Course 1",
+      "description": "First grade course",
+      "students": 120,
+      "sections": 3
+    },
+    {
+      "title": "Course 2",
+      "description": "Second grade course",
+      "students": 125,
+      "sections": 3
+    },
+    {
+      "title": "Course 3",
+      "description": "Third grade course",
+      "students": 130,
+      "sections": 4
+    },
+    {
+      "title": "Course 4",
+      "description": "Fourth grade course",
+      "students": 128,
+      "sections": 3
+    },
+    {
+      "title": "Course 5",
+      "description": "Fifth grade course",
+      "students": 132,
+      "sections": 4
+    },
+    {
+      "title": "Course 6",
+      "description": "Sixth grade course",
+      "students": 135,
+      "sections": 4
+    },
+    {
+      "title": "Course 7",
+      "description": "Seventh grade course",
+      "students": 140,
+      "sections": 5
+    },
+    {
+      "title": "Course 8",
+      "description": "Eighth grade course",
+      "students": 138,
+      "sections": 4
+    },
+    {
+      "title": "Course 9",
+      "description": "Ninth grade course",
+      "students": 142,
+      "sections": 5
+    },
+    {
+      "title": "Course 10",
+      "description": "Tenth grade course",
+      "students": 150,
+      "sections": 5
+    }
+  ]
+}

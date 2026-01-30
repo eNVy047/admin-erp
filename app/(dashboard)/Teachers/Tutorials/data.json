@@ -1,0 +1,22 @@
+{
+  "title": "Tutorials",
+  "description": "Teacher tutorials and resources",
+  "tutorials": [
+    {
+      "title": "Class Management",
+      "duration": "15 min",
+      "level": "Beginner"
+    },
+    {
+      "title": "Grading System",
+      "duration": "20 min",
+      "level": "Intermediate"
+    },
+    {
+      "title": "Student Communication",
+      "duration": "10 min",
+      "level": "Beginner"
+    }
+  ]
+}
+

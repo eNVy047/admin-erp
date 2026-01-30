@@ -1,0 +1,47 @@
+{
+  "title": "Notices",
+  "description": "Notice management system",
+  "metrics": [
+    {
+      "title": "Total Notices",
+      "value": "48",
+      "change": "+12",
+      "icon": "bell"
+    },
+    {
+      "title": "Active",
+      "value": "35",
+      "change": "+8",
+      "icon": "check-circle"
+    },
+    {
+      "title": "Views",
+      "value": "12.5k",
+      "change": "+2.3k",
+      "icon": "eye"
+    }
+  ],
+  "items": [
+    {
+      "title": "Notice 1",
+      "description": "First notice",
+      "date": "10 Feb, 2024",
+      "views": "7k",
+      "pinned": true
+    },
+    {
+      "title": "Notice 2",
+      "description": "Second notice",
+      "date": "6 Feb, 2024",
+      "views": "5k",
+      "pinned": false
+    },
+    {
+      "title": "Notice 3",
+      "description": "Third notice",
+      "date": "2 Feb, 2024",
+      "views": "3k",
+      "pinned": false
+    }
+  ]
+}

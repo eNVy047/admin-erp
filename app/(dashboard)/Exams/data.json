@@ -1,0 +1,67 @@
+{
+  "title": "Exams",
+  "description": "Exam management system",
+  "metrics": [
+    {
+      "title": "Total Exams",
+      "value": "45",
+      "change": "+8",
+      "icon": "clipboard"
+    },
+    {
+      "title": "Upcoming",
+      "value": "12",
+      "change": "+3",
+      "icon": "calendar"
+    },
+    {
+      "title": "Completed",
+      "value": "33",
+      "change": "+5",
+      "icon": "check-circle"
+    }
+  ],
+  "items": [
+    {
+      "title": "Exam 1",
+      "description": "First examination",
+      "date": "2024-03-15",
+      "students": 120
+    },
+    {
+      "title": "Quizzes",
+      "description": "Quiz management",
+      "date": "2024-03-20",
+      "students": 150
+    },
+    {
+      "title": "Assignments",
+      "description": "Assignment management",
+      "date": "2024-03-25",
+      "students": 140
+    }
+  ],
+  "recentExams": [
+    {
+      "name": "Mid Term Exam",
+      "subject": "Mathematics",
+      "class": "Class 9",
+      "date": "15/3/24",
+      "status": "Completed"
+    },
+    {
+      "name": "Final Exam",
+      "subject": "Science",
+      "class": "Class 10",
+      "date": "20/4/24",
+      "status": "Upcoming"
+    },
+    {
+      "name": "Quiz Test",
+      "subject": "English",
+      "class": "Class 8",
+      "date": "10/3/24",
+      "status": "Completed"
+    }
+  ]
+}

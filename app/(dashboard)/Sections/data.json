@@ -1,0 +1,44 @@
+{
+  "title": "Sections",
+  "description": "Section management system",
+  "metrics": [
+    {
+      "title": "Total Sections",
+      "value": "35",
+      "change": "+3",
+      "icon": "layout"
+    },
+    {
+      "title": "Students",
+      "value": "1,260",
+      "change": "+45",
+      "icon": "users"
+    },
+    {
+      "title": "Average Size",
+      "value": "36",
+      "change": "+2",
+      "icon": "user-check"
+    }
+  ],
+  "items": [
+    {
+      "title": "Section 1",
+      "description": "First section",
+      "students": 40,
+      "class": "Class 1"
+    },
+    {
+      "title": "Section 2",
+      "description": "Second section",
+      "students": 38,
+      "class": "Class 1"
+    },
+    {
+      "title": "Section 3",
+      "description": "Third section",
+      "students": 42,
+      "class": "Class 2"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Hostels",
+  "description": "Hostel management system",
+  "metrics": [
+    {
+      "title": "Total Hostels",
+      "value": "8",
+      "change": "+2",
+      "icon": "building"
+    },
+    {
+      "title": "Residents",
+      "value": "450",
+      "change": "+35",
+      "icon": "users"
+    },
+    {
+      "title": "Capacity",
+      "value": "600",
+      "change": "+50",
+      "icon": "bed"
+    }
+  ],
+  "items": [
+    {
+      "title": "Hostel 1",
+      "description": "First hostel",
+      "residents": 60,
+      "capacity": 80,
+      "type": "Boys"
+    },
+    {
+      "title": "Hostel 2",
+      "description": "Second hostel",
+      "residents": 55,
+      "capacity": 75,
+      "type": "Girls"
+    },
+    {
+      "title": "Hostel 3",
+      "description": "Third hostel",
+      "residents": 70,
+      "capacity": 90,
+      "type": "Boys"
+    }
+  ]
+}

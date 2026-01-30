@@ -1,0 +1,64 @@
+{
+  "title": "Home",
+  "description": "Home dashboard overview",
+  "metrics": [
+    {
+      "title": "Students",
+      "value": "1260",
+      "change": "+12%",
+      "icon": "users"
+    },
+    {
+      "title": "Teachers",
+      "value": "224",
+      "change": "+8%",
+      "icon": "user-check"
+    },
+    {
+      "title": "Parents",
+      "value": "840",
+      "change": "+15%",
+      "icon": "users-round"
+    },
+    {
+      "title": "Earnings",
+      "value": "$54,000",
+      "change": "+23%",
+      "icon": "dollar-sign"
+    }
+  ],
+  "items": [
+    {
+      "title": "Admin",
+      "description": "Admin management"
+    },
+    {
+      "title": "Teachers",
+      "description": "Teacher management"
+    },
+    {
+      "title": "Students",
+      "description": "Student management"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Inter-school competition",
+      "description": "Sports, singing, drawing, drama",
+      "date": "10 Feb, 2023",
+      "views": "7k"
+    },
+    {
+      "title": "Disciplinary action notice",
+      "description": "If school discipline is not followed",
+      "date": "6 Feb, 2023",
+      "views": "7k"
+    },
+    {
+      "title": "School Annual function",
+      "description": "Celebration 2023-24",
+      "date": "2 Feb, 2023",
+      "views": "7k"
+    }
+  ]
+}

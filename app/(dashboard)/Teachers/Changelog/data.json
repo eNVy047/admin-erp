@@ -1,0 +1,17 @@
+{
+  "title": "Changelog",
+  "description": "Teacher system changelog",
+  "changes": [
+    {
+      "version": "2.1.0",
+      "date": "2024-03-15",
+      "changes": ["Added new grading features", "Improved class management"]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2024-02-01",
+      "changes": ["Major UI update", "New dashboard design"]
+    }
+  ]
+}
+

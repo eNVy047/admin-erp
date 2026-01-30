@@ -1,0 +1,22 @@
+{
+  "title": "Genesis",
+  "description": "Genesis student group management",
+  "metrics": [
+    {
+      "title": "Total Students",
+      "value": "420",
+      "change": "+25"
+    },
+    {
+      "title": "Active",
+      "value": "395",
+      "change": "+18"
+    },
+    {
+      "title": "Graduated",
+      "value": "25",
+      "change": "+7"
+    }
+  ]
+}
+
